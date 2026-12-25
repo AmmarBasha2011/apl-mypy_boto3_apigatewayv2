@@ -1,0 +1,20 @@
+{
+  "name": "mypy_boto3_apigatewayv2",
+  "package": "mypy-boto3-apigatewayv2",
+  "version": "1.0.0",
+  "title": "مكتبة mypy_boto3_apigatewayv2 للغة APL",
+  "description": "مكتبة mypy_boto3_apigatewayv2 للغة APL. كلمات عربية للغة APL تلف حزمة mypy_boto3_apigatewayv2.",
+  "entry": "mypy_boto3_apigatewayv2_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mypy-boto3-apigatewayv2"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mypy_boto3_apigatewayv2"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mypy_boto3_apigatewayv2"
+}
